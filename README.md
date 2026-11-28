@@ -51,7 +51,7 @@
 <a href="https://www.linkedin.com/in/danilo-queiroz-de-barros/">
   <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-478061?style=for-the-badge&logo=linkedin-white&logoColor=fff" alt="linkedin" />
 </a>
-<a href="https://[daniloqueiroz.itch.io]/">
+<a href="https://daniloqueiroz.itch.io/">
   <img src="https://img.shields.io/badge/itch.io-478061?style=for-the-badge&logo=Itch.io&logoColor=white" alt="itch" />
 </a>
 <a href="mailto:danqueiroz2008@gmail.com">
