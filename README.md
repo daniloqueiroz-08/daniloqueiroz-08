@@ -1,7 +1,7 @@
 <h1 data-importer="text" align="center">Fala guys!</h1>
 
 <p align="center">
-  <img src="https://giphy.com/embed/OovKvQaKzwzLy" alt="take your time" width="500" />
+  <img src="https://i.giphy.com/media/OovKvQaKzwzLy/giphy.gif" alt="take your time" width="500" />
 </p>
 
 <h1 data-importer="text" align="center"> Me chamo Danilo!</h1>
