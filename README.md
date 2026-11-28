@@ -1,16 +1,52 @@
-## Hi there 👋
+<h1 data-importer="text" align="center">Fala guys!</h1>
 
-<!--
-**daniloqueiroz-08/daniloqueiroz-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://i.giphy.com/media/Ws6T5PN7wHv3cY8xy8/giphy.gif" alt="Coding in the zone" width="500" />
+</p>
 
-Here are some ideas to get you started:
+<h1 data-importer="text" align="center"> Me chamo Danilo!</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p data-importer="text" align="center">Sou estudante de Ciências da Computação que tem um interesse paranormal em games e RPGs! 🎮🎲</p>
+<br/>
+<br/>
+<br/>
+
+<h2 data-importer="text" align="center">Linguagens e ferramentas que sei trabalhar:</h2>
+
+<div data-importer="techs" align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Godot Engine-478CBF?logo=godotengine&logoColor=white&style=for-the-badge" height="40" alt="godot logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white&style=for-the-badge" height="40" alt="arduino logo" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white&style=for-the-badge" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" height="40" alt="html5 logo"  />
+</div>
+<br/>
+<br/>
+<br/>
+<br/>
+
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=daniloqueiroz-08&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
+<br/>
+<br/>
+
+<h2 align='center'> Onde me encontrar: </h2>
+
+<div align='center'>
+<a href="https://www.linkedin.com/in/danilo-queiroz-de-barros/">
+  <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-478061?style=for-the-badge&logo=linkedin-white&logoColor=fff" alt="linkedin" />
+</a>
+<a href="https://[daniloqueiroz.itch.io]/">
+  <img src="https://img.shields.io/badge/itch.io-478061?style=for-the-badge&logo=Itch.io&logoColor=white" alt="itch" />
+</a>
+<a href="mailto:danqueiroz2008@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-478061?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" />
+</a>
+</div>
