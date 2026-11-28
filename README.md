@@ -54,7 +54,7 @@
 <a href="https://daniloqueiroz.itch.io/">
   <img src="https://img.shields.io/badge/itch.io-478061?style=for-the-badge&logo=Itch.io&logoColor=white" alt="itch" />
 </a>
-<a href="mailto:danqueiroz2008@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=danqueiroz2008@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-478061?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail" />
 </a>
 </div>
